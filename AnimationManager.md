@@ -20,7 +20,7 @@ Creates an animation manager that updates every 16ms (aprox 60fps)
 ***
 
 <details>
-<summary><h3>AnimationManager(int updateInterval)</h3></summary>
+<summary><h3>AnimationManager(...)</h3></summary>
 
 <details>
 <summary><h4>What it does</h4></summary>
@@ -61,7 +61,7 @@ Stops the animation manager
 ***
 
 <details>
-<summary><h3>animateMove(JComponent target, float toX, float toY, float duration, Easing easing)</h3></summary>
+<summary><h3>animateMove(...)</h3></summary>
 
 <details>
 <summary><h4>What it does</h4></summary>
@@ -86,7 +86,7 @@ Move a JComponent with an easing
 ***
 
 <details>
-<summary><h3>animateFade(JComponent target, float toOpacity, float duration, Easing easing)</h3></summary>
+<summary><h3>animateFade(...)</h3></summary>
 
 <details>
 <summary><h4>What it does</h4></summary>
@@ -110,7 +110,7 @@ Fade an AnimatedJComponent with an easing
 ***
 
 <details>
-<summary><h3>animateScale(JComponent target, float toScaleX, float toScaleY, float duration, Easing easing)</h3></summary>
+<summary><h3>animateScale(...)</h3></summary>
 
 <details>
 <summary><h4>What it does</h4></summary>
@@ -135,7 +135,7 @@ Change the scale of a JComponent with an easing
 ***
 
 <details>
-<summary><h3>animateRotation(JComponent target, float toRotationDegrees, float duration, Easing easing)</h3></summary>
+<summary><h3>animateRotation(...)</h3></summary>
 
 <details>
 <summary><h4>What it does</h4></summary>
