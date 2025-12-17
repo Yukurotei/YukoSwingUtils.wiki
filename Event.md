@@ -1,0 +1,39 @@
+# Event
+## What is it?
+You tell it to run at a specific time and it will run.
+## Methods
+
+<details>
+<summary><h3>Event(...)</h3></summary>
+
+<details>
+<summary><h4>What it does</h4></summary>
+It creates an event with the time to trigger and the action to run.
+</details>
+
+<details>
+<summary><h4>Parameters/Arguments</h4></summary>
+<ul>
+<li>triggerTime:float - How long after the program starts the event runs</li>
+<li>action:Runnable - The action</li>
+</ul>
+</details>
+
+</details>
+
+***
+
+<details>
+<summary><h3>hasBeenTriggered()</h3></summary>
+
+<details>
+<summary><h4>What it does</h4></summary>
+Returns if the event was triggered or not
+</details>
+
+<details>
+<summary><h4>Returns</h4></summary>
+boolean
+</details>
+
+</details>
