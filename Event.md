@@ -14,7 +14,7 @@ It creates an event with the time to trigger and the action to run.
 <details>
 <summary><h4>Parameters/Arguments</h4></summary>
 <ul>
-<li>triggerTime:float - How long after the program starts the event runs</li>
+<li>triggerTime:float - How long after the program starts the event runs (in seconds)</li>
 <li>action:Runnable - The action</li>
 </ul>
 </details>
