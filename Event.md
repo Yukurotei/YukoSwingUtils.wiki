@@ -21,7 +21,8 @@ It creates an event with the time to trigger and the action to run.
 
 <details>
 <summary><h4>Example</h4></summary>
-```
+
+```java
 AnimationManager animationManager = new AnimationManager(); //Example initialization of AnimationManager
 
 animationManager.getEventManager().addEvent(new Event(1.5f, () -> {
