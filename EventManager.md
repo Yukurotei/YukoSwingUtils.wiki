@@ -22,7 +22,7 @@ Adds an event to the Event <b>Manager</b>
 
 <details>
 <summary><h4>Example</h4></summary>
-<a href="https://github.com/Yukurotei/YukoSwingUtils/wiki/Event#example)">LINK TO EVENTS</a>
+<a href="https://github.com/Yukurotei/YukoSwingUtils/wiki/Event#example)">see Event's example</a>
 </details>
 
 </details>
