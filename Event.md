@@ -19,6 +19,11 @@ It creates an event with the time to trigger and the action to run.
 </ul>
 </details>
 
+<details>
+<summary><h4>Example</h4></summary>
+stestatset
+</details>
+
 </details>
 
 ***
