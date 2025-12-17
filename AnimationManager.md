@@ -29,7 +29,7 @@ It creates an animation manager that updates at the rate that is specified
 
 <details>
 <summary><h4>Parameters/Arguments</h4></summary>
-<ul><li>updateInterval:int - the rate in ms at which the manager updates (shorter = smoother BUT = more resources used)</li></ul>
+<ul><li>updateInterval:int - The rate in ms at which the manager updates (shorter = smoother BUT = more resources used)</li></ul>
 </details>
 
 </details>
