@@ -46,7 +46,7 @@ Event triggered at 1.5 seconds!
 ***
 
 <details>
-<summary><h3>hasBeenTriggered()</h3></summary>
+<summary><h3>.hasBeenTriggered()</h3></summary>
 
 <details>
 <summary><h4>What it does</h4></summary>
