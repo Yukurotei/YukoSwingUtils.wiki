@@ -20,4 +20,9 @@ Adds an event to the Event <b>Manager</b>
 <ul><li>event:Event - The event</li></ul>
 </details>
 
+<details>
+<summary><h4>Example</h4></summary>
+LINK TO EVENT PAGE
+</details>
+
 </details>
