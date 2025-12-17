@@ -37,7 +37,7 @@ It creates an animation manager that updates at the rate that is specified
 ***
 
 <details>
-<summary><h3>Start()</h3></summary>
+<summary><h3>.start()</h3></summary>
 
 <details>
 <summary><h4>What it does</h4></summary>
@@ -49,7 +49,7 @@ Restarts the animation manager
 ***
 
 <details>
-<summary><h3>Stop()</h3></summary>
+<summary><h3>.stop()</h3></summary>
 
 <details>
 <summary><h4>What it does</h4></summary>
@@ -61,7 +61,7 @@ Stops the animation manager
 ***
 
 <details>
-<summary><h3>animateMove(...)</h3></summary>
+<summary><h3>.animateMove(...)</h3></summary>
 
 <details>
 <summary><h4>What it does</h4></summary>
@@ -86,7 +86,7 @@ Move a JComponent with an easing
 ***
 
 <details>
-<summary><h3>animateFade(...)</h3></summary>
+<summary><h3>.animateFade(...)</h3></summary>
 
 <details>
 <summary><h4>What it does</h4></summary>
@@ -110,7 +110,7 @@ Fade an AnimatedJComponent with an easing
 ***
 
 <details>
-<summary><h3>animateScale(...)</h3></summary>
+<summary><h3>.animateScale(...)</h3></summary>
 
 <details>
 <summary><h4>What it does</h4></summary>
@@ -122,8 +122,8 @@ Change the scale of a JComponent with an easing
 
 <ul>
 <li>target:JComponent - The JComponent</li>
-<li>toScaleX:float - The new x scale</li>
-<li>toScaleY:float - The new y scale</li>
+<li>toScaleXPercentage:float - The new x scale in DECIMAL PERCENTAGE (1 is 100%, 0.1 is 10%, so on)</li>
+<li>toScaleYPercentage:float - The new y scale in DECIMAL PERCENTAGE (1 is 100%, 0.1 is 10%, so on)</li>
 <li>duration:float - The duration of the animation (in seconds)</li>
 <li>easing:Easing - The easing</li>
 </ul>
@@ -135,7 +135,7 @@ Change the scale of a JComponent with an easing
 ***
 
 <details>
-<summary><h3>animateRotation(...)</h3></summary>
+<summary><h3>.animateRotation(...)</h3></summary>
 
 <details>
 <summary><h4>What it does</h4></summary>
@@ -159,7 +159,7 @@ Rotate the AnimatedJComponent with an easing
 ***
 
 <details>
-<summary><h3>getEventManager()</h3></summary>
+<summary><h3>.getEventManager()</h3></summary>
 
 <details>
 <summary><h4>What it does</h4></summary>
