@@ -24,7 +24,7 @@ Creates an animation manager that updates every 16ms (aprox 60fps)
 
 <details>
 <summary><h4>What it does</h4></summary>
-It creates an animation manager that updates every 16ms (aprox 60fps)
+It creates an animation manager that updates at the rate that is specified
 </details>
 
 <details>
