@@ -21,7 +21,18 @@ It creates an event with the time to trigger and the action to run.
 
 <details>
 <summary><h4>Example</h4></summary>
-stestatset
+```java
+AnimationManager animationManager = new AnimationManager(); //Example initialization of AnimationManager
+
+animationManager.getEventManager().addEvent(new Event(1.5f, () -> {
+    System.out.println("Event triggered at 1.5 seconds!");
+}));
+```
+After 1.5 seconds...
+```
+----Console----
+Event triggered at 1.5 seconds!
+```
 </details>
 
 </details>
