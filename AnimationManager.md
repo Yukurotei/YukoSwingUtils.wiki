@@ -29,7 +29,7 @@ It creates an animation manager that updates at the rate that is specified
 
 <details>
 <summary><h4>Parameters/Arguments</h4></summary>
-<ul><li>updateInterval - the rate in ms at which the manager updates (shorter = smoother BUT = more resources used)</li></ul>
+<ul><li>updateInterval:int - the rate in ms at which the manager updates (shorter = smoother BUT = more resources used)</li></ul>
 </details>
 
 </details>
@@ -72,11 +72,11 @@ Move a JComponent with an easing
 <summary><h4>Parameters/Arguments</h4></summary>
 
 <ul>
-<li>target - The JComponent</li>
-<li>toX - The new x</li>
-<li>toY - The new y</li>
-<li>duration - The duration of the animation (in seconds)</li>
-<li>easing - The easing</li>
+<li>target:JComponent - The JComponent</li>
+<li>toX:float - The new x</li>
+<li>toY:float - The new y</li>
+<li>duration:float - The duration of the animation (in seconds)</li>
+<li>easing:Easing - The easing</li>
 </ul>
 
 </details>
@@ -97,10 +97,10 @@ Fade an AnimatedJComponent with an easing
 <summary><h4>Parameters/Arguments</h4></summary>
 
 <ul>
-<li>target - The AnimatedJComponent</li>
-<li>toOpacity - The new opacity (0-1)</li>
-<li>duration - The duration of the animation (in seconds)</li>
-<li>easing - The easing</li>
+<li>target:JComponent - The AnimatedJComponent</li>
+<li>toOpacity:float - The new opacity (0-1)</li>
+<li>duration:float - The duration of the animation (in seconds)</li>
+<li>easing:Easing - The easing</li>
 </ul>
 
 </details>
@@ -121,11 +121,11 @@ Change the scale of a JComponent with an easing
 <summary><h4>Parameters/Arguments</h4></summary>
 
 <ul>
-<li>target - The JComponent</li>
-<li>toScaleX - The new x scale</li>
-<li>toScaleY - The new y scale</li>
-<li>duration - The duration of the animation (in seconds)</li>
-<li>easing - The easing</li>
+<li>target:JComponent - The JComponent</li>
+<li>toScaleX:float - The new x scale</li>
+<li>toScaleY:float - The new y scale</li>
+<li>duration:float - The duration of the animation (in seconds)</li>
+<li>easing:Easing - The easing</li>
 </ul>
 
 </details>
@@ -146,10 +146,10 @@ Rotate the AnimatedJComponent with an easing
 <summary><h4>Parameters/Arguments</h4></summary>
 
 <ul>
-<li>target - The AnimatedJComponent</li>
-<li>toRotationDegrees - The amount of degrees to rotate</li>
-<li>duration - The duration of the animation (in seconds)</li>
-<li>easing - The easing</li>
+<li>target:JComponent - The AnimatedJComponent</li>
+<li>toRotationDegrees:float - The amount of degrees to rotate</li>
+<li>duration:float - The duration of the animation (in seconds)</li>
+<li>easing:Easing - The easing</li>
 </ul>
 
 </details>
