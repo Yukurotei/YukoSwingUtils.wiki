@@ -38,7 +38,7 @@ Event triggered at 1.5 seconds!
 
 <details>
 <summary><h4>Precaution</h4></summary>
-**EVENTS ARE MULTI-THREADED**, sooo have fun.
+<br>EVENTS ARE MULTI-THREADED</br>, sooo have fun.
 </details>
 
 </details>
